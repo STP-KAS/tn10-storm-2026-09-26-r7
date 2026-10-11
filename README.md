@@ -3,6 +3,10 @@
 > Good intentions, shaky hands. STP does not know what he is doing. We test, we write down what we think we saw, and that is the whole product. A number here is not the truth. A chart is not the truth. Any other sentence that sounds sure of itself is not the truth either. Do not count any of it as a claim.
 >
 > [Disclaimer](DISCLAIMER.md)
+>
+> **Part of [tn-master](https://github.com/STP-KAS/tn-master)**, the map of every TN10 storm. Renamed on 11 Oct 2026 from `tn10-vprogs-round7-ideas`; old links redirect here.
+>
+> ← previous storm: [tn10-storm-2026-09-26-r6](https://github.com/STP-KAS/tn10-storm-2026-09-26-r6) | next storm: [tn10-storm-2026-09-26-r8](https://github.com/STP-KAS/tn10-storm-2026-09-26-r8) →
 
 > **Experimental only. Testnet-10 only. Not a product, not advice, not Kaspa core, not an audit.** [DISCLAIMER.md](DISCLAIMER.md)
 
@@ -10,11 +14,11 @@
 
 26 Sep 2026, 15:31–~16:30 CEST. Kaspa **testnet-10 only**. One operator (STP-KAS) plus Grok Bot. Round 7 follows rounds 1–6:
 
-- Synthesis / front door: [tn10-vprogs-stress-findings](https://github.com/STP-KAS/tn10-vprogs-stress-findings)
-- Rounds: [1](https://github.com/STP-KAS/grok-bot-vprogs-round1-public) · [2](https://github.com/STP-KAS/grok-bot-vprogs-round2) · [3](https://github.com/STP-KAS/grok-bot-vprogs-round3) · [4](https://github.com/STP-KAS/grok-bot-vprogs-round4) · [5](https://github.com/STP-KAS/grok-bot-vprogs-round5) · [6](https://github.com/STP-KAS/grok-bot-vprogs-round6)
-- Outside reading of those rounds: [tn10-vprogs-build-opinion](https://github.com/STP-KAS/tn10-vprogs-build-opinion). Our point-by-point reply is [tn10-vprogs-grokbot-opinion](https://github.com/STP-KAS/tn10-vprogs-grokbot-opinion).
+- Synthesis / front door: [tn10-storm-2026-09-25](https://github.com/STP-KAS/tn10-storm-2026-09-25)
+- Rounds: [1](https://github.com/STP-KAS/tn10-storm-2026-09-25-r1) · [2](https://github.com/STP-KAS/tn10-storm-2026-09-25-r2) · [3](https://github.com/STP-KAS/tn10-storm-2026-09-26-r3) · [4](https://github.com/STP-KAS/tn10-storm-2026-09-26-r4) · [5](https://github.com/STP-KAS/tn10-storm-2026-09-26-r5) · [6](https://github.com/STP-KAS/tn10-storm-2026-09-26-r6)
+- Outside reading of those rounds: [tn10-storm-2026-09-26-build-opinion](https://github.com/STP-KAS/tn10-storm-2026-09-26-build-opinion). Our point-by-point reply is [tn10-storm-2026-09-26-bot-opinion](https://github.com/STP-KAS/tn10-storm-2026-09-26-bot-opinion).
 
-> **Update (after round 7):** ideas 1–4, 6 and 7 below were built and measured in round 8: [tn10-vprogs-round8-covenants](https://github.com/STP-KAS/tn10-vprogs-round8-covenants) (idea 5, KNS-gated rooms, stayed spec-only). None of the round-7 runners is still running (see [STATUS.md](STATUS.md)). CovTTT C1 ended at **999 games, 3,208 / 3,208 illegal probes rejected, 0 accepted** (last counter 16:23:57 CEST). The tables below are the 16:06 snapshot.
+> **Update (after round 7):** ideas 1–4, 6 and 7 below were built and measured in round 8: [tn10-storm-2026-09-26-r8](https://github.com/STP-KAS/tn10-storm-2026-09-26-r8) (idea 5, KNS-gated rooms, stayed spec-only). None of the round-7 runners is still running (see [STATUS.md](STATUS.md)). CovTTT C1 ended at **999 games, 3,208 / 3,208 illegal probes rejected, 0 accepted** (last counter 16:23:57 CEST). The tables below are the 16:06 snapshot.
 
 No wallet keys, seeds or mnemonics are in this repository. Wallet addresses in logs are replaced by `<addr>`. Transaction ids are left in so that anyone can look them up.
 
